@@ -233,7 +233,7 @@
       </h3>
     </div>
 
-    <div class="max-w-full overflow-y-auto">
+    <div class="max-w-full overflow-y-auto" data-lenis-prevent>
 
       <div 
         v-if="isInitialLoading"

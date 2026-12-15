@@ -241,6 +241,7 @@
       </button>
       <div
         class="flex flex-col flex-1 gap-5 min-h-0 overflow-y-auto p-5 max-sm:gap-3 max-sm:p-3"
+        data-lenis-prevent
       >
         <div
           class="flex flex-col flex-1 gap-5 mb-4 max-sm:gap-2"
