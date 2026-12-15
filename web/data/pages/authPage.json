@@ -12,8 +12,8 @@
          },
          "emailInput": {
            "placeholder": {
-             "ru": "Логин",
-             "en": "Login"
+              "ru": "Ваша почта",
+              "en": "Your Email"
            }
          },
          "passwordInput": {
@@ -110,8 +110,8 @@
         },
         "emailInput": {
           "placeholder": {
-            "ru": "Логин",
-            "en": "Login"
+            "ru": "Ваша почта",
+            "en": "Your Email"
           }
         },
         "passwordInput": {
